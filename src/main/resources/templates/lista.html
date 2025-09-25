@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Lista de Artículos</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 20px; background: #f4f4f4; }
+        h1 { text-align: center; }
+        ul { list-style: none; padding: 0; }
+        li { background: #fff; margin: 10px 0; padding: 15px; border-radius: 8px;
+             box-shadow: 0 2px 4px rgba(0,0,0,0.1); }
+    </style>
+</head>
+<body>
+    <h1>📦 Lista de Artículos</h1>
+    <ul>
+        <li th:each="art : ${articulos}">
+            <span th:text="${art.nombre}"></span> - 
+            $<span th:text="${art.precio}"></span>
+        </li>
+    </ul>
+</body>
+</html>
